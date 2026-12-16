@@ -1,0 +1,5 @@
+2026-12-13 22:17:54,960 - INFO - Validation completed. Valid: 160, Invalid: 0
+2026-12-13 22:29:30,769 - INFO - Validation completed. Valid: 159, Invalid: 1
+2026-12-13 22:31:20,470 - ERROR - Invalid CSV header.
+2026-12-13 22:38:03,882 - INFO - Validation completed. Valid: 160, Invalid: 0
+2026-12-15 22:57:08,186 - INFO - Validation completed. Valid: 160, Invalid: 0

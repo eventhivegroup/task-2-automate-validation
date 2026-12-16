@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"160 valid, 0 invalid","160 valid, 0 invalid",PASS,normal_test.png
+T02,Missing or empty input,Empty CSV error,Input CSV file is empty,PASS,empty_test.png
+T03,Constraint violation,"159 valid, 1 invalid","159 valid, 1 invalid",PASS,invalid_test.png
